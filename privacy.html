@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="index,follow">
+<title>ILDA 개인정보 처리방침</title>
+<!--
+  초안 (2026-12-08). 법률 검토 전입니다. [대괄호] 칸을 채우고, 검토가 끝나면 아래 #draft 안내를 지운 뒤 스토어에 이 주소를 넣으세요.
+  공개 주소 예: https://ilda.kr/privacy.html (웹 빌드의 public/ 폴더라 앱 안에도 같이 들어갑니다)
+-->
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; color: #191f28; background: #fff; line-height: 1.7; word-break: keep-all; }
+  main { max-width: 760px; margin: 0 auto; padding: calc(env(safe-area-inset-top, 0px) + 20px) 20px calc(env(safe-area-inset-bottom, 0px) + 48px); }
+  h1 { font-size: 26px; margin: 8px 0 4px; }
+  h2 { font-size: 19px; margin: 32px 0 8px; padding-top: 8px; border-top: 1px solid #eef0f3; }
+  p, li { font-size: 16px; }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; margin: 8px 0; }
+  th, td { border: 1px solid #e5e8eb; padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: #f7f8fa; font-weight: 600; }
+  .muted { color: #6b7684; font-size: 14px; }
+  #draft { background: #fff4e5; border: 1px solid #ffd8a8; border-radius: 12px; padding: 12px 14px; font-size: 14px; }
+  .back { display: inline-flex; align-items: center; min-height: 52px; padding: 0 4px; color: #191f28; font-size: 16px; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+  <a class="back" href="/" onclick="if (history.length > 1) { history.back(); return false; }">← 돌아가기</a>
+  <div id="draft">이 문서는 법률 검토 전 초안입니다. 검토 후 확정됩니다.</div>
+  <h1>ILDA 개인정보 처리방침</h1>
+  <p class="muted">시행일: [2026년 12월 ○○일] · 최종 수정: 2026년 12월 8일</p>
+
+  <p>ILDA(일다, 이하 「서비스」)는 [운영사 법인명](이하 「회사」)이 운영하는, 제조·시공·외식 현장 팀을 위한 출퇴근·작업일지·채팅 서비스입니다. 회사는 「개인정보 보호법」 등 관련 법령을 지키며, 이용자의 개인정보를 아래와 같이 처리합니다.</p>
+  <p>서비스는 직원을 고용한 사업장(이하 「고객사」)이 가입해 직원을 초대하는 방식으로 쓰입니다. 직원의 근무 기록에 대해서는 고객사가 개인정보처리자이고, 회사는 고객사의 위탁을 받아 처리합니다. 대표(고객사) 계정 정보는 회사가 직접 처리합니다.</p>
+
+  <h2>1. 처리하는 개인정보와 목적</h2>
+  <table>
+    <tr><th>항목</th><th>목적</th></tr>
+    <tr><td>휴대폰 번호, 이름, 비밀번호(암호화해 저장), 소속 회사, 역할(대표·관리자·반장·작업자), 팀</td><td>회원 식별, 로그인, 직원 초대, 권한 구분</td></tr>
+    <tr><td>출근·퇴근 시각(서버 시각과 버튼을 누른 기기 시각), 근무일, 휴게·연장·야간 근무 시간</td><td>근태 기록, 근무 시간·주 52시간 계산, 고객사의 근로시간 관리</td></tr>
+    <tr><td>작업일지(작업 내용, 공정, 시간, 차량·주문, 비고), 작업 사진</td><td>작업 보고·확인, 고객사의 작업 기록 보관</td></tr>
+    <tr><td>채팅 메시지와 채팅 사진, 공지와 읽음 여부</td><td>현장 소통, 공지 전달</td></tr>
+    <tr><td>자료실 파일(도면, 작업 기준서, 안전 자료)</td><td>업무 자료 공유</td></tr>
+    <tr><td>휴대폰 알림 주소·토큰, 앱 버전, 기기 종류(안드로이드·아이폰·브라우저)</td><td>새 메시지·공지 알림 보내기</td></tr>
+    <tr><td>접속 기록(IP 주소, 접속 시각), 변경 기록(누가 언제 무엇을 바꿨는지)</td><td>보안, 부정 이용 방지, 분쟁 대응</td></tr>
+    <tr><td>(고객사가 선택한 경우) 가져온 카카오톡 대화 기록 중 업무 보고·지시</td><td>지난 작업 기록을 서비스로 옮기기</td></tr>
+  </table>
+  <p><b>수집하지 않는 정보</b>: 근무 중 위치(GPS)는 수집하지 않습니다. 사진은 올리기 전에 휴대폰에서 줄이면서 위치 정보(EXIF·GPS)를 지우고, 서버에서도 한 번 더 지웁니다. 주민등록번호, 계좌번호, 급여 정보는 받지 않으며, 자료실에서도 사업자등록증·통장·계약서·급여·단가 자료는 올릴 수 없게 막습니다.</p>
+
+  <h2>2. AI 작업일지 정리 (Anthropic)</h2>
+  <p>작업일지와 붙여 넣은 보고 글을 보기 쉽게 정리하기 위해, 글 내용을 Anthropic, PBC(미국)의 AI 모델(Claude)로 보냅니다.</p>
+  <ul>
+    <li>보내기 전에 휴대폰 번호, 이메일, 주민등록번호처럼 보이는 글자를 지웁니다. 사진은 보내지 않습니다.</li>
+    <li>Anthropic 은 API로 받은 내용을 AI 학습에 쓰지 않으며, 정해진 기간이 지나면 지웁니다. [Anthropic 상업 약관·데이터 보존 기간 확인 후 기재]</li>
+    <li>AI가 정리한 결과는 사람이 「맞아요」 또는 「고치기」로 확인하고, 원래 글은 그대로 남습니다.</li>
+    <li>고객사는 이 기능을 끌 수 있습니다. [끄는 방법 확정 후 기재]</li>
+  </ul>
+
+  <h2>3. 처리 위탁과 국외 이전</h2>
+  <table>
+    <tr><th>받는 곳 (국가)</th><th>맡기는 일</th><th>옮기는 항목</th><th>보유 기간</th></tr>
+    <tr><td>Anthropic, PBC (미국)</td><td>작업일지·보고 글 AI 정리</td><td>개인 식별 정보를 지운 작업 글</td><td>[Anthropic 보존 기간]</td></tr>
+    <tr><td>Google LLC, Firebase Cloud Messaging (미국)</td><td>앱 알림 보내기</td><td>알림 토큰, 알림 제목·짧은 내용</td><td>알림 전달 후 Google 정책에 따름</td></tr>
+    <tr><td>Apple Inc., APNs (미국)</td><td>아이폰 알림 전달</td><td>알림 토큰, 알림 제목·짧은 내용</td><td>알림 전달 후 Apple 정책에 따름</td></tr>
+    <tr><td>[서버·저장소 업체명] ([국가])</td><td>서버 운영, 사진·파일 보관</td><td>위 1번의 모든 항목</td><td>회원 탈퇴 또는 위탁 계약 종료까지</td></tr>
+  </table>
+  <p>국외 이전은 서비스를 쓸 때 인터넷으로 그때그때 전송됩니다. 국외 이전을 원하지 않으면 AI 정리를 끄거나 알림을 끌 수 있으며, 이 경우 해당 기능만 쓸 수 없습니다. 회사는 개인정보를 팔거나 광고에 쓰지 않으며, 법령에 따른 경우 외에는 제3자에게 제공하지 않습니다.</p>
+
+  <h2>4. 보유 기간과 파기</h2>
+  <ul>
+    <li>계정 정보(이름, 휴대폰 번호, 비밀번호): 계정을 지우면 바로 지웁니다.</li>
+    <li>출퇴근·작업일지·사진·채팅: 고객사의 업무 기록이라 고객사가 이용하는 동안 보관합니다. 근로기준법에 따라 고객사는 근로자 명부·근로계약 관련 서류를 3년간 보관해야 합니다. 계정을 지운 직원의 기록은 이름과 번호를 지우고 「탈퇴한 직원」으로 남습니다.</li>
+    <li>고객사가 서비스를 해지하면 [30일] 안에 고객사의 데이터를 지웁니다. 해지 전에 기록을 내려받을 수 있습니다.</li>
+    <li>접속·변경 기록: 3년</li>
+    <li>가져온 카카오톡 원본 대화는 정리가 끝나면 지우고, 업무 기록으로 고른 내용만 남깁니다.</li>
+  </ul>
+  <p>전자 파일은 복구할 수 없는 방법으로 지웁니다.</p>
+
+  <h2>5. 이용자의 권리</h2>
+  <ul>
+    <li>내 정보를 보고, 고치고, 지워 달라고, 처리를 멈춰 달라고 요구할 수 있습니다.</li>
+    <li><b>계정 지우기</b>: 앱의 「더보기 → 계정 지우기」에서 바로 지울 수 있습니다.</li>
+    <li>근무 기록처럼 고객사가 보관하는 기록은 고객사(회사 대표)에게 요청하거나 아래 연락처로 알려 주시면 고객사와 함께 처리합니다.</li>
+    <li>만 14세 미만은 서비스를 쓸 수 없습니다.</li>
+  </ul>
+
+  <h2>6. 안전하게 지키는 방법</h2>
+  <ul>
+    <li>비밀번호는 scrypt 로 암호화해 저장하고, 로그인 열쇠(세션)도 원본이 아닌 해시만 저장합니다.</li>
+    <li>회사(고객사)마다 데이터베이스에서 행 단위로 막아(RLS), 다른 회사의 기록을 볼 수 없습니다.</li>
+    <li>모든 통신은 암호화(HTTPS)합니다. 출퇴근 원본 기록은 고치거나 지울 수 없게 저장하고, 바꾼 내용은 변경 기록으로 남깁니다.</li>
+    <li>개인정보를 다루는 사람을 최소한으로 정하고 접근 기록을 남깁니다.</li>
+  </ul>
+
+  <h2>7. 자동으로 수집하는 정보</h2>
+  <p>웹에서는 로그인 유지를 위해 쿠키 1개(ilda_session)를 씁니다. 앱에서는 같은 목적으로 로그인 열쇠를 휴대폰 안에 저장합니다. 광고·분석용 쿠키나 추적 도구는 쓰지 않습니다.</p>
+
+  <h2>8. 개인정보 보호책임자</h2>
+  <ul>
+    <li>책임자: [이름] ([직책])</li>
+    <li>연락처: help@ilda.kr [확인 필요] · [전화번호]</li>
+  </ul>
+  <p>개인정보 침해에 대한 상담은 개인정보침해신고센터(privacy.kisa.or.kr, 국번 없이 118), 개인정보분쟁조정위원회(www.kopico.go.kr, 1833-6972)에도 할 수 있습니다.</p>
+
+  <h2>9. 바뀌는 경우</h2>
+  <p>이 방침이 바뀌면 시행 7일 전(중요한 변경은 30일 전)부터 앱 공지로 알립니다.</p>
+</main>
+</body>
+</html>
